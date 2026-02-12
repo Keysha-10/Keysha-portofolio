@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keysha Chika Anindira | Creative Copywriter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:italic,wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FFFDF9; /* Soft Cream */
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-pastel-pink { background-color: #FFDEE9; }
+        .bg-pastel-blue { background-color: #E3F2FD; }
+        .text-soft-pink { color: #F48FB1; }
+        .text-soft-blue { color: #90CAF9; }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .fade-in {
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FFFDF9; }
+        ::-webkit-scrollbar-thumb { background: #FFDEE9; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header / Navigasi -->
+    <header class="fixed w-full top-0 z-50 bg-white/70 backdrop-blur-md border-b border-pink-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter text-gray-900">
+                KEYSHA<span class="text-soft-pink">.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide uppercase">
+                <a href="#home" class="hover:text-soft-pink transition-colors">Home</a>
+                <a href="#about" class="hover:text-soft-pink transition-colors">About</a>
+                <a href="#skills" class="hover:text-soft-pink transition-colors">Skills</a>
+                <a href="#portfolio" class="hover:text-soft-pink transition-colors">Portfolio</a>
+                <a href="#contact" class="hover:text-soft-pink transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-gray-600">
+                <i class="fa-solid fa-bars-staggered text-xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section / Beranda -->
+    <section id="home" class="min-h-screen flex items-center pt-20 overflow-hidden bg-gradient-to-br from-[#FFFDF9] via-[#FFDEE9]/30 to-[#E3F2FD]/30">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1" data-aos="fade-right">
+                <p class="text-soft-pink font-medium tracking-widest mb-2 uppercase">Creative Copywriter</p>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Keysha Chika <br/> <span class="font-serif italic text-gray-700">Anindira</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-md">
+                    Keysha | Romanticizing life, one flower at a time. 💌
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#portfolio" class="bg-gray-900 text-white px-8 py-3 rounded-full hover:bg-gray-700 transition-all shadow-lg hover:shadow-xl">
+                        Lihat Portofolio
+                    </a>
+                    <a href="#contact" class="border border-gray-900 px-8 py-3 rounded-full hover:bg-gray-900 hover:text-white transition-all">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center relative">
+                <!-- Dekorasi -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-pastel-blue rounded-full mix-blend-multiply filter blur-xl opacity-70 floating"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-pastel-pink rounded-full mix-blend-multiply filter blur-xl opacity-70 floating" style="animation-delay: 1s"></div>
+                
+                <div class="relative w-64 h-80 md:w-80 md:h-[450px] rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white">
+                    <img src="https://drive.google.com/thumbnail?id=1QPCJgkQ7DVyPllnUAne-48oHHdrUW4Hz&sz=w1000" alt="Keysha Chika Anindira" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4">Tentang Saya</h2>
+                    <div class="w-16 h-1 bg-pastel-pink mx-auto"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-start">
+                    <div>
+                        <p class="text-gray-600 leading-relaxed mb-6">
+                            Hailing from SMAN 1 Subang, romanticizing life through acoustic melodies and the power of a blank page. A creative soul who finds magic in starlit skies and the chaos of a messy notebook. Turning everyday moments into poetry and every chord into a story. 🦢🪷
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mt-8">
+                            <div class="p-4 bg-pastel-blue/30 rounded-2xl">
+                                <h4 class="font-bold text-sm uppercase tracking-wider mb-2">Minat</h4>
+                                <p class="text-sm text-gray-600">Bisnis • Writer • Purposeful Art</p>
+                            </div>
+                            <div class="p-4 bg-pastel-pink/30 rounded-2xl">
+                                <h4 class="font-bold text-sm uppercase tracking-wider mb-2">Nilai</h4>
+                                <p class="text-sm text-gray-600">Reliable, Meticulous, Creative, Accountability</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <h3 class="font-bold text-xl mb-4">Pendidikan</h3>
+                        <div class="relative pl-8 border-l-2 border-pink-100 space-y-8">
+                            <div>
+                                <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-pastel-pink border-2 border-white"></div>
+                                <h4 class="font-bold">SMA Negeri 1 Subang</h4>
+                                <p class="text-sm text-gray-500 italic">Sekarang</p>
+                            </div>
+                            <div>
+                                <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-pastel-blue border-2 border-white"></div>
+                                <h4 class="font-bold">SMP Negeri 1 Subang</h4>
+                            </div>
+                            <div>
+                                <div class="absolute -left-[9px] w-4 h-4 rounded-full bg-gray-200 border-2 border-white"></div>
+                                <h4 class="font-bold">SDN Rosela Indah</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="skills" class="py-24 bg-[#E3F2FD]/20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Keahlian</h2>
+                <div class="w-16 h-1 bg-pastel-blue mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Hard Skills -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-blue-50">
+                    <h3 class="text-xl font-bold mb-6 flex items-center">
+                        <i class="fa-solid fa-pen-nib mr-3 text-soft-blue"></i> Hard Skills
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium">
+                                <span>Content Creation</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-100 rounded-full h-2">
+                                <div class="bg-soft-blue h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium">
+                                <span>Musical Performance</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-100 rounded-full h-2">
+                                <div class="bg-soft-blue h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-pink-50">
+                    <h3 class="text-xl font-bold mb-6 flex items-center">
+                        <i class="fa-solid fa-heart mr-3 text-soft-pink"></i> Soft Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-pastel-pink/40 rounded-full text-sm font-medium">Creative Thinking</span>
+                        <span class="px-4 py-2 bg-pastel-pink/40 rounded-full text-sm font-medium">Public Speaking</span>
+                        <span class="px-4 py-2 bg-pastel-pink/40 rounded-full text-sm font-medium">Time Management</span>
+                        <span class="px-4 py-2 bg-pastel-pink/40 rounded-full text-sm font-medium">Meticulous</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Karya & Proyek</h2>
+                <div class="w-16 h-1 bg-pastel-pink mx-auto"></div>
+            </div>
+            <div class="max-w-5xl mx-auto">
+                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden border border-gray-100 shadow-xl transition-all hover:-translate-y-2">
+                    <div class="grid md:grid-cols-2">
+                        <div class="h-64 md:h-auto bg-pastel-blue/30 flex items-center justify-center">
+                            <i class="fa-solid fa-book-open text-7xl text-soft-blue opacity-50 group-hover:scale-110 transition-transform duration-500"></i>
+                        </div>
+                        <div class="p-8 md:p-12">
+                            <div class="flex items-center space-x-2 mb-4">
+                                <span class="bg-pastel-pink text-pink-600 text-xs font-bold px-3 py-1 rounded-full uppercase">Self-Published</span>
+                                <span class="text-gray-400 text-xs">2022</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Keysha’s Smile (Senyum Keysha)</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                My writing journey reached a beautiful milestone in 2022 when I published 'Senyum Keysha'. What started as a series of short stories for writing competitions eventually led me to receive the 'Parasamya Praja Nugraha' award in Purwakarta. This book represents my first leap into purposeful art.
+                            </p>
+                            <a href="https://www.kompasiana.com" target="_blank" class="inline-flex items-center text-soft-pink font-bold hover:underline">
+                                Lihat Artikel Berita <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prestasi -->
+                <div class="mt-12 grid md:grid-cols-2 gap-6">
+                    <div class="p-6 bg-[#FFFDF9] border border-pink-100 rounded-3xl flex items-center space-x-6">
+                        <div class="w-14 h-14 bg-pastel-pink rounded-2xl flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-trophy text-pink-500 text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Parasamya Praja Nugraha</h4>
+                            <p class="text-xs text-gray-500 italic">Awarded in Purwakarta, 2022</p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-[#FFFDF9] border border-blue-100 rounded-3xl flex items-center space-x-6">
+                        <div class="w-14 h-14 bg-pastel-blue rounded-2xl flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-star text-blue-500 text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Self-Published Author</h4>
+                            <p class="text-xs text-gray-500 italic">Personal Milestone</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="py-24 bg-pastel-pink/10">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-white rounded-[3rem] shadow-2xl overflow-hidden border border-white">
+                <div class="grid md:grid-cols-2">
+                    <div class="p-12 bg-pastel-pink/30">
+                        <h2 class="text-3xl font-bold mb-6">Mari Berkolaborasi</h2>
+                        <p class="text-gray-600 mb-8">Punya ide proyek menarik atau sekadar ingin menyapa? Silakan hubungi saya melalui platform berikut.</p>
+                        <div class="space-y-6">
+                            <a href="mailto:keyshaachika@gmail.com" class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm">
+                                    <i class="fa-solid fa-envelope text-soft-pink"></i>
+                                </div>
+                                <span class="text-sm font-medium">keyshaachika@gmail.com</span>
+                            </a>
+                            <a href="https://wa.me/6289629849596" class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm">
+                                    <i class="fa-solid fa-phone text-soft-pink"></i>
+                                </div>
+                                <span class="text-sm font-medium">0896 2984 9596</span>
+                            </a>
+                            <a href="https://www.instagram.com/keyshandira" target="_blank" class="flex items-center space-x-4 group">
+                                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm">
+                                    <i class="fa-brands fa-instagram text-soft-pink"></i>
+                                </div>
+                                <span class="text-sm font-medium">@keyshandira</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-12">
+                        <form onsubmit="event.preventDefault(); document.getElementById('success-msg').classList.remove('hidden');" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Nama</label>
+                                <input type="text" class="w-full bg-gray-50 border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-soft-pink outline-none transition-all" placeholder="Masukkan nama Anda">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Pesan</label>
+                                <textarea rows="4" class="w-full bg-gray-50 border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-soft-pink outline-none transition-all" placeholder="Tuliskan pesan Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-soft-pink text-white font-bold py-4 rounded-xl hover:bg-pink-400 transition-colors shadow-lg shadow-pink-200">
+                                Kirim Pesan
+                            </button>
+                            <p id="success-msg" class="hidden text-center text-green-500 text-sm font-medium mt-2">Pesan terkirim! (Hanya Simulasi)</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white text-center">
+        <div class="container mx-auto px-6">
+            <div class="text-xl font-bold tracking-tighter text-gray-900 mb-6">
+                KEYSHA<span class="text-soft-pink">.</span>
+            </div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-soft-pink transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-soft-pink transition-colors"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-soft-pink transition-colors"><i class="fa-solid fa-envelope text-xl"></i></a>
+            </div>
+            <p class="text-sm text-gray-400">©️ Keysha – 2026. Dibuat dengan cinta & bunga. 🌸</p>
+        </div>
+    </footer>
+
+    <!-- Hiasan Lucu (Floating Icons) -->
+    <div class="fixed bottom-10 right-10 pointer-events-none opacity-20 hidden lg:block">
+        <i class="fa-solid fa-flower text-soft-pink text-4xl floating"></i>
+    </div>
+    <div class="fixed top-32 left-10 pointer-events-none opacity-20 hidden lg:block">
+        <i class="fa-solid fa-music text-soft-blue text-3xl floating" style="animation-delay: 1.5s"></i>
+    </div>
+
+</body>
+</html>
